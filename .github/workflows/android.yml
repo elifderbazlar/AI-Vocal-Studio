@@ -35,3 +35,5 @@ jobs:
         with:
           name: AI-Vocal-Studio-APK
           path: app/build/outputs/apk/debug/*.apk
+
+      
